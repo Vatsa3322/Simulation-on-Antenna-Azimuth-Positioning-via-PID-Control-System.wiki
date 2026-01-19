@@ -61,6 +61,16 @@ I Referred [Control System Engineering book by Norman S. Nise](https://www.amazo
 
 3. **Controller :**
 
+   Without Controller , System reach only via plant dynamics, High overshoot, slow settling point.
    
+   Types of Controllers used in Antenna positioning:
+   1.  PID 
+   2.  State-Feedback(pole placement method)
+   3.  LQR(Linear Quadratic Regulator)
+   4.  LQG(Linear Quadratic Gaussian)
+   5.  Fuzzy Logic Controller 
+   6.  Self-Fuzzy Logic Controller 
+   7.  Discrete PID 
 
-
+4. **How PID Works :**
+  
