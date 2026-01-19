@@ -73,4 +73,49 @@ I Referred [Control System Engineering book by Norman S. Nise](https://www.amazo
    7.  Discrete PID 
 
 4. **How PID Works :**
+   PID works on poles, zeros, Time Constants Kp, Ki, Kd
+   
+   Proportional (P):
+   
+   1. Reacts to current error
+
+   2. Causes High Overshoot
+  
+   Integral (I):
+   
+   1. Reacts to accumulated error
+   
+   2. Eliminate Steady-state error
+   
+   3. Can slow system
+
+   Derivative(D):
+
+   1. Reacts for rate for error
+
+   2. Adds Damping to integral
+
+5. ** Ziegler - Nicholas tuning method:**
+
+   (i) Set Ki and Kd to zero
+   
+   (ii) Increase Kp until the system shows sustained oscillations.
+
+   (iv) Record 
+
+        Kc :- value at constant amplitude  oscillations 
+
+        Tu :- Time between two consecutive peaks
+
+    (v) Compute PID gains using Z-N formulas
+
+        Kp = 16.4, Ti = 0.15, Td = 0.25, you can follow this [paper](https://www.researchgate.net/publication/326628443_Antenna_Azimuth_Position_Control_System_using_PID_Controller_State-Feedback_Controller_Approach) for reference
+
+       You can play with these values, How system response for various input like ramp, sine inputs.
+       
+
+        
+  
+   
+   
   
